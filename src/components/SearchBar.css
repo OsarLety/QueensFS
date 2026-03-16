@@ -1,0 +1,129 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap");
+
+.search-bar {
+  background: #ffffff;
+  padding: 1rem 2rem;
+  border-bottom: 1px solid #f0eae6;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+  font-family: "Inter", sans-serif;
+}
+
+.search-form {
+  max-width: 700px;
+  margin: 0 auto;
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.search-input {
+  flex: 1;
+  padding: 0.9rem 1.5rem;
+  border: 1px solid #e0e0e0;
+  border-radius: 50px;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+  background: #fafafa;
+  font-family: "Inter", sans-serif;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #c2185b;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(194, 24, 91, 0.1);
+}
+
+.search-input::placeholder {
+  color: #aaa;
+  font-weight: 300;
+}
+
+.search-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #1e1e1e;
+  color: white;
+  border: none;
+  padding: 0.9rem 2.2rem;
+  border-radius: 50px;
+  font-size: 0.95rem;
+  font-weight: 400;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  letter-spacing: 0.3px;
+  font-family: "Inter", sans-serif;
+}
+
+.search-button:hover {
+  background: #c2185b;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(194, 24, 91, 0.2);
+}
+
+.search-button svg {
+  stroke: white;
+  width: 18px;
+  height: 18px;
+}
+
+.search-button:active {
+  transform: translateY(0);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .search-bar {
+    padding: 1rem;
+  }
+
+  .search-form {
+    gap: 0.5rem;
+  }
+
+  .search-input {
+    padding: 0.8rem 1.2rem;
+    font-size: 0.9rem;
+  }
+
+  .search-button {
+    padding: 0.8rem 1.5rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .search-form {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .search-input {
+    width: 100%;
+    padding: 0.8rem 1.2rem;
+  }
+
+  .search-button {
+    width: 100%;
+    padding: 0.8rem;
+    justify-content: center;
+  }
+}
+
+/* Animación de entrada */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.search-bar {
+  animation: slideDown 0.3s ease-out;
+}

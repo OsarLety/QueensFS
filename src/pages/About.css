@@ -1,0 +1,199 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap");
+
+:root {
+  --ink: #0a0a0a;
+  --warm: #f7f4ef;
+  --gold: #b8973a;
+  --muted: #888;
+  --border: rgba(0, 0, 0, 0.09);
+}
+
+.about-page {
+  font-family: "Jost", sans-serif;
+  background: #fff;
+}
+
+.about-page .container {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.hero-about {
+  position: relative;
+  height: 70vh;
+  overflow: hidden;
+}
+
+.hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+  display: block;
+  transition: transform 8s ease;
+}
+
+.hero-about:hover .hero-image {
+  transform: scale(1.03);
+}
+
+.hero-about .hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.65) 0%,
+    rgba(0, 0, 0, 0.1) 60%
+  );
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  padding: 4rem 5rem;
+}
+
+.hero-about .hero-overlay h2 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(3rem, 5vw, 5.5rem);
+  font-weight: 300;
+  color: white;
+  margin-bottom: 0.5rem;
+  letter-spacing: 0.05em;
+}
+
+.hero-about .hero-overlay p {
+  font-size: 0.88rem;
+  letter-spacing: 0.12em;
+  color: rgba(255, 255, 255, 0.65);
+  text-transform: uppercase;
+}
+
+.mission {
+  padding: 6rem 5rem;
+}
+
+.mission-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  align-items: center;
+}
+
+.mission-text h2 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(2rem, 3vw, 3rem);
+  font-weight: 300;
+  margin-bottom: 1.5rem;
+  color: var(--ink);
+}
+
+.mission-text p {
+  font-size: 0.92rem;
+  line-height: 1.9;
+  color: #555;
+  font-weight: 300;
+}
+
+.mission-image img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  display: block;
+}
+
+.values {
+  background: var(--warm);
+  padding: 6rem 5rem;
+}
+
+.values h2 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(2rem, 3vw, 3rem);
+  font-weight: 300;
+  text-align: center;
+  margin-bottom: 3.5rem;
+  color: var(--ink);
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.value-item {
+  text-align: center;
+}
+
+.value-item img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 1.5rem;
+}
+
+.value-item h3 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: var(--ink);
+  margin-bottom: 0.5rem;
+}
+
+.value-item p {
+  font-size: 0.82rem;
+  color: var(--muted);
+  letter-spacing: 0.06em;
+}
+
+.team {
+  padding: 6rem 5rem;
+  text-align: center;
+}
+
+.team h2 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(2rem, 3vw, 3rem);
+  font-weight: 300;
+  color: var(--ink);
+  margin-bottom: 1rem;
+}
+
+.team > p {
+  font-size: 0.92rem;
+  color: #555;
+  font-weight: 300;
+  line-height: 1.8;
+  max-width: 600px;
+  margin: 0 auto 3rem;
+}
+
+.team-image img {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .mission {
+    padding: 4rem 2rem;
+  }
+  .mission-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .values {
+    padding: 4rem 2rem;
+  }
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+  .team {
+    padding: 4rem 2rem;
+  }
+  .hero-about .hero-overlay {
+    padding: 2rem;
+  }
+}

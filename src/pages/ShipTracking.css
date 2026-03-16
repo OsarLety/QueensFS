@@ -1,0 +1,469 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Jost:wght@200;300;400;500&display=swap");
+
+.track-page {
+  min-height: 80vh;
+  background: #f7f4ef;
+  font-family: "Jost", sans-serif;
+  padding: 4rem 1.5rem 5rem;
+}
+
+.track-inner {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+/* Header */
+.track-header {
+  margin-bottom: 2.5rem;
+}
+.track-eyebrow {
+  display: block;
+  font-size: 0.6rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #b8973a;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+}
+.track-title {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 300;
+  color: #0a0a0a;
+  margin-bottom: 0.4rem;
+}
+.track-sub {
+  font-size: 0.78rem;
+  color: #888;
+  font-weight: 300;
+}
+
+/* Form */
+.track-form {
+  display: flex;
+  gap: 0;
+  margin-bottom: 0.75rem;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+}
+
+.track-input-wrap {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0 1rem;
+  background: #fff;
+  color: #aaa;
+}
+.track-input {
+  flex: 1;
+  background: none;
+  border: none;
+  outline: none;
+  font-family: "Jost", sans-serif;
+  font-size: 0.88rem;
+  color: #0a0a0a;
+  padding: 0.875rem 0;
+  font-weight: 300;
+}
+.track-input::placeholder {
+  color: #bbb;
+}
+
+.track-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #0a0a0a;
+  color: #fff;
+  border: none;
+  padding: 0 1.75rem;
+  cursor: pointer;
+  font-family: "Jost", sans-serif;
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transition: background 0.15s;
+  white-space: nowrap;
+  height: 52px;
+}
+.track-btn:hover {
+  background: #222;
+}
+
+.track-hint {
+  font-size: 0.68rem;
+  color: #aaa;
+  font-weight: 300;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-bottom: 2.5rem;
+}
+.track-hint strong {
+  color: #0a0a0a;
+  font-weight: 500;
+}
+
+/* Not Found */
+.track-notfound {
+  text-align: center;
+  padding: 3.5rem 2rem;
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.07);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  color: #ddd;
+  margin-bottom: 2rem;
+}
+.track-notfound h3 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.4rem;
+  font-weight: 300;
+  color: #0a0a0a;
+}
+.track-notfound p {
+  font-size: 0.78rem;
+  color: #888;
+  font-weight: 300;
+  max-width: 300px;
+}
+
+/* Result */
+.track-result {
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.07);
+  overflow: hidden;
+}
+
+/* Status Banner */
+.track-status-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.07);
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.track-status-banner.success {
+  background: #f0fdf4;
+}
+.track-status-banner.info {
+  background: #eff6ff;
+}
+.track-status-banner.warning {
+  background: #fffbeb;
+}
+
+.track-status-left {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.track-status-badge {
+  font-size: 0.58rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  padding: 0.22rem 0.7rem;
+  border: 1px solid transparent;
+}
+.track-status-badge.success {
+  background: #f0fdf4;
+  color: #2d9c6e;
+  border-color: rgba(45, 156, 110, 0.2);
+}
+.track-status-badge.info {
+  background: #eff6ff;
+  color: #1d4ed8;
+  border-color: rgba(29, 78, 216, 0.2);
+}
+.track-status-badge.warning {
+  background: #fffbeb;
+  color: #b45309;
+  border-color: rgba(180, 83, 9, 0.2);
+}
+
+.track-order-id {
+  font-size: 0.78rem;
+  color: #888;
+  font-weight: 300;
+  letter-spacing: 0.08em;
+}
+
+.track-eta {
+  text-align: right;
+}
+.track-eta-label {
+  font-size: 0.58rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #b8973a;
+  font-weight: 500;
+  margin-bottom: 2px;
+}
+.track-eta-date {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: #0a0a0a;
+}
+
+/* Meta */
+.track-meta {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.07);
+}
+.track-meta-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 1.25rem 1.25rem;
+  border-right: 1px solid rgba(0, 0, 0, 0.07);
+  color: #aaa;
+}
+.track-meta-item:last-child {
+  border-right: none;
+}
+.track-meta-label {
+  font-size: 0.58rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #b8973a;
+  font-weight: 500;
+  margin-bottom: 3px;
+}
+.track-meta-val {
+  font-size: 0.78rem;
+  color: #0a0a0a;
+  font-weight: 300;
+  line-height: 1.4;
+}
+.track-meta-val.mono {
+  font-family: "DM Mono", monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+}
+
+/* Progress Bar */
+.track-progress-wrap {
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.07);
+}
+.track-progress-bar {
+  height: 3px;
+  background: rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+.track-progress-fill {
+  height: 100%;
+  background: #0a0a0a;
+  transition: width 0.8s ease;
+}
+.track-progress-label {
+  font-size: 0.65rem;
+  color: #aaa;
+  font-weight: 300;
+  letter-spacing: 0.06em;
+}
+
+/* Timeline */
+.track-timeline {
+  padding: 1.5rem;
+}
+
+.track-step {
+  display: flex;
+  gap: 1rem;
+  padding-bottom: 0;
+  position: relative;
+}
+
+.track-step-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+  width: 28px;
+}
+
+.track-step-dot {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(0, 0, 0, 0.18);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  flex-shrink: 0;
+  color: #aaa;
+  font-size: 0.7rem;
+  transition: all 0.25s;
+  position: relative;
+  z-index: 1;
+}
+
+.track-step.done .track-step-dot {
+  background: #0a0a0a;
+  border-color: #0a0a0a;
+  color: #fff;
+}
+.track-step.active .track-step-dot {
+  border-color: #b8973a;
+  background: #fff;
+  color: #b8973a;
+  box-shadow: 0 0 0 4px rgba(184, 151, 58, 0.12);
+}
+
+.track-dot-pulse {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #b8973a;
+  animation: pulse 1.4s ease infinite;
+}
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.5);
+    opacity: 0.6;
+  }
+}
+
+.track-step-line {
+  width: 1.5px;
+  flex: 1;
+  min-height: 32px;
+  background: rgba(0, 0, 0, 0.1);
+  margin: 2px 0;
+}
+.track-step-line.done {
+  background: #0a0a0a;
+}
+
+.track-step-body {
+  padding-bottom: 1.5rem;
+  flex: 1;
+  min-width: 0;
+}
+.track-step:last-child .track-step-body {
+  padding-bottom: 0;
+}
+
+.track-step-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 4px;
+}
+.track-step-status {
+  font-size: 0.82rem;
+  font-weight: 400;
+  color: #bbb;
+}
+.track-step.done .track-step-status {
+  color: #0a0a0a;
+}
+.track-step.active .track-step-status {
+  color: #0a0a0a;
+  font-weight: 500;
+}
+
+.track-step-time {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.65rem;
+  color: #aaa;
+  font-weight: 300;
+  white-space: nowrap;
+}
+
+.track-step-location {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.68rem;
+  color: #aaa;
+  font-weight: 300;
+}
+.track-step.done .track-step-location {
+  color: #888;
+}
+
+/* Tips */
+.track-tips {
+  margin-top: 3rem;
+}
+.track-tips-title {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.3rem;
+  font-weight: 300;
+  color: #0a0a0a;
+  margin-bottom: 1.5rem;
+}
+.track-tips-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.track-tip-card {
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.07);
+  padding: 1.5rem 1.25rem;
+}
+.track-tip-icon {
+  color: #b8973a;
+  margin-bottom: 0.875rem;
+}
+.track-tip-card h4 {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: #0a0a0a;
+  margin-bottom: 0.4rem;
+}
+.track-tip-card p {
+  font-size: 0.72rem;
+  color: #888;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .track-meta {
+    grid-template-columns: 1fr;
+  }
+  .track-meta-item {
+    border-right: none;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.07);
+  }
+  .track-meta-item:last-child {
+    border-bottom: none;
+  }
+  .track-tips-grid {
+    grid-template-columns: 1fr;
+  }
+  .track-form {
+    flex-direction: column;
+  }
+  .track-btn {
+    height: 46px;
+    justify-content: center;
+  }
+}

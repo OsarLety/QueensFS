@@ -1,0 +1,274 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap");
+
+.admin-login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  padding: 2rem;
+  font-family: "Inter", sans-serif;
+}
+
+.admin-login-card {
+  width: 100%;
+  max-width: 400px;
+  background: white;
+  padding: 2.5rem;
+  border-radius: 24px;
+  box-shadow: 0 30px 60px -15px rgba(0, 0, 0, 0.3);
+  border: 1px solid #333;
+}
+
+.admin-login-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.admin-icon-wrapper {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 1.5rem;
+  background: linear-gradient(135deg, #c2185b, #e91e63);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.admin-icon-wrapper svg {
+  width: 36px;
+  height: 36px;
+  stroke: white;
+}
+
+.admin-login-header h1 {
+  font-size: 1.8rem;
+  font-weight: 500;
+  color: #1e1e1e;
+  margin-bottom: 0.5rem;
+}
+
+.admin-login-header p {
+  color: #888;
+  font-size: 0.9rem;
+}
+
+/* Alertas - ÚNICO ELEMENTO QUE MUESTRA INFO DE SEGURIDAD */
+.admin-alert {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem;
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+  animation: fadeIn 0.3s ease;
+}
+
+.alert-error {
+  background: #fef2f2;
+  border: 1px solid #fed7d7;
+  color: #b91c1c;
+}
+
+.alert-warning {
+  background: #fff3e0;
+  border: 1px solid #ffe0b2;
+  color: #e65100;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Formulario */
+.admin-login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #999;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0 1rem;
+  border: 1.5px solid #eaeaea;
+  border-radius: 12px;
+  background: white;
+  transition: all 0.2s;
+}
+
+.input-wrapper:focus-within {
+  border-color: #c2185b;
+  box-shadow: 0 0 0 3px rgba(194, 24, 91, 0.1);
+}
+
+.input-wrapper svg {
+  width: 18px;
+  height: 18px;
+  stroke: #999;
+  transition: stroke 0.2s;
+}
+
+.input-wrapper:focus-within svg {
+  stroke: #c2185b;
+}
+
+.input-wrapper input {
+  flex: 1;
+  padding: 14px 0;
+  border: none;
+  font-size: 0.95rem;
+  background: transparent;
+  font-family: "Inter", sans-serif;
+}
+
+.input-wrapper input:focus {
+  outline: none;
+}
+
+.input-wrapper input::placeholder {
+  color: #ccc;
+  font-weight: 300;
+}
+
+.input-wrapper input:disabled {
+  background: transparent;
+  color: #999;
+  cursor: not-allowed;
+}
+
+.eye-button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  color: #999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s;
+}
+
+.eye-button:hover:not(:disabled) {
+  color: #c2185b;
+}
+
+.eye-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.eye-button svg {
+  width: 18px;
+  height: 18px;
+  stroke: currentColor;
+}
+
+/* Botón */
+.admin-login-button {
+  background: #1e1e1e;
+  color: white;
+  border: none;
+  padding: 1rem;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 0.5rem;
+  width: 100%;
+  font-family: "Inter", sans-serif;
+}
+
+.admin-login-button:hover:not(:disabled) {
+  background: #c2185b;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px -5px rgba(194, 24, 91, 0.3);
+}
+
+.admin-login-button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+/* Footer */
+.admin-login-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid #f0f0f0;
+}
+
+.back-link {
+  color: #666;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.back-link:hover {
+  color: #c2185b;
+}
+
+.security-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  color: #999;
+}
+
+.security-badge svg {
+  stroke: #999;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .admin-login-page {
+    padding: 1rem;
+  }
+
+  .admin-login-card {
+    padding: 1.5rem;
+  }
+
+  .admin-login-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .admin-login-footer {
+    flex-direction: column;
+    gap: 1rem;
+    text-align: center;
+  }
+}

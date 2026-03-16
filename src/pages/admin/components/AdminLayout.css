@@ -1,0 +1,28 @@
+.admin-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.admin-main-content {
+  flex: 1;
+  margin-left: 260px;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-content-area {
+  flex: 1;
+  padding: 2rem;
+  background: #f8f6f3;
+  overflow-y: auto;
+}
+
+@media (max-width: 768px) {
+  .admin-main-content {
+    margin-left: 80px;
+  }
+
+  .admin-content-area {
+    padding: 1rem;
+  }
+}
